@@ -1,6 +1,6 @@
 # ¡Hola! Soy Nicolás 👋 
 
-🚀 **Estudiante Avanzado de Ciencia de Datos e Inteligencia Artificial & Full Stack Developer**
+🚀 **Técnico Superior en Ciencia de Datos e Inteligencia Artificial & Full Stack Developer**
 
 Me apasiona construir soluciones tecnológicas eficientes, seguras y robustas en la intersección entre el desarrollo backend estructurado y el análisis inteligente de datos. Me enfoco en resolver problemas complejos de negocio y automatizar flujos de trabajo orientados a entornos globales y remotos.
 
@@ -27,7 +27,7 @@ Plataforma integral orientada a la fidelización y soporte inteligente de usuari
 
 ### 📚 Educación y Certificaciones continuas
 
-- 🎓 **Estudiante Avanzado en Ciencia de Datos e Inteligencia Artificial** 
+- 🎓 **Técnico Superior en Ciencia de Datos e Inteligencia Artificial** 
 - 🏅 **Formación Técnica:** Bootcamps y especializaciones en Desafío LATAM, Platzi, Código Facilito y Udemy.
 - 💼 **Rutas Verificadas (LinkedIn Learning):** Fundamentos de Programación, Análisis de Datos y Fundamentos de Ciberseguridad.
 
