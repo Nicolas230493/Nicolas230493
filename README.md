@@ -15,13 +15,10 @@ Me apasiona construir soluciones tecnológicas eficientes, seguras y robustas en
 
 ---
 
-### ⭐️ Proyecto Destacado
+### ⭐️ Proyectos destacados
 
-#### 📱 [Impulso Smart — Sistema de Gestión Posventa](AQUÍ_VA_EL_LINK_A_TU_REPOSITORIO_DE_IMPULSO_SMART)
-Plataforma integral orientada a la fidelización y soporte inteligente de usuarios post-compra.
-- **Backend robusto:** Diseñado bajo arquitecturas limpias utilizando tecnologías escalables.
-- **Gestión eficiente de datos:** Modelado de bases de datos relacionales en MySQL para un manejo óptimo y seguro de la información de clientes.
-- **Módulo analítico:** Implementación de consultas y procesamiento de datos para el seguimiento de KPIs de satisfacción y tiempos de respuesta.
+- **[Análisis de ventas — dashboard interactivo](https://portfolio-ventas-nicolas.greatbamboo32.chatgpt.site):** análisis de 1.000 facturas de tres sucursales con SQL y Python, con validación de totales antes de publicar los resultados.
+- **[Minería de Datos I — proyecto en equipo (ITSE)](https://github.com/Nicolas230493/PI_Mineria_Datos_1):** limpieza de datos documentada, análisis exploratorio y reducción de dimensionalidad mediante PCA.
 
 ---
 
